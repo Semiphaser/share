@@ -41,7 +41,52 @@ https://umc76317pln.redcdn.org/hls/mpegts/Kv7l5lK5edlT6ZlYI4Yu/970/3270664929/53
 #EXTINF:0 group-title="Movies", Поздняя слава
 https://ibs24367fja.redcdn.org/hls/mpegts/Kv7l5lK5edlT6ZlYI4Yu/971/3270664929/ChloVUT54M1wLZK6hZTFHw/1795080415/2026/10/KaKnkUqsGqpzexVGmB9g_360.mp4/index-v1-a1.m3u8
 
-
+#EXTINF:0 group-title="IPTV Ukraine", Pershyi
+https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", 1+1 Ukraina
+http://stream.mcquack.net/219/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", Suspilne Kultura
+http://stream.mcquack.net/435/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", Suspilne Sport
+http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", ICTV2
+http://cdnua05.hls.tv/919/hls/8743361621b245838bee193c9ec28322/4835/stream.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", ICTV Serialy
+http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", Inter
+http://stream.mcquack.net/174/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", UNIAN TV
+https://m3u8.ott.blue/watch/236/index.m3u8?geo=auto&token=94450098895765784220366841698509
+#EXTINF:0 group-title="IPTV Ukraine", Bigudi
+http://212.79.122.11:5014/udp/239.255.6.13:1234
+#EXTINF:0 group-title="IPTV Ukraine", Novyi Kanal
+http://stream.mcquack.net/157/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", TET
+http://stream.mcquack.net/338/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", 2+2
+http://stream.mcquack.net/173/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", M1
+http://stream.mcquack.net/218/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", M2
+http://stream.mcquack.net/330/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", NTN
+https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", Mega
+https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", ПлюсПлюс
+http://stream.mcquack.net/339/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", Ми — Україна
+http://212.79.122.11:5014/udp/239.255.6.7:1234
+#EXTINF:0 group-title="IPTV Ukraine", Оце ТБ
+http://212.79.122.11:5014/udp/239.255.6.4:1234
+#EXTINF:0 group-title="IPTV Ukraine", K1
+http://stream.mcquack.net/270/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", Enter-Film
+http://stream.mcquack.net/322/index.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", Піксель TV
+https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+#EXTINF:0 group-title="IPTV Ukraine", 5 Kanal
+http://stream.mcquack.net/291/index.m3u8
 
 
 #EXTINF:0 group-title="Молодожёны", Молодожёны s01e01
